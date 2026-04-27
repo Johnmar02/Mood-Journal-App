@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools"
+          package="com.example.mentalhealthjournal">
+	
+	<application
+			android:allowBackup="true"
+			android:fullBackupContent="@xml/backup_rules"
+			android:dataExtractionRules="@xml/data_extraction_rules"
+			android:label="Mental and Health Journal"
+			android:supportsRtl="true"
+			android:icon="@mipmap/mentalhealthjournal_round"
+			android:roundIcon="@drawable/mood"
+			android:theme="@style/Theme.MentalHealthJournal">
+		
+	
+		<activity
+				android:name=".WelcomeActivity"
+				android:exported="true">
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN"/>
+				<category android:name="android.intent.category.LAUNCHER"/>
+			</intent-filter>
+		</activity>
+		
+		<!-- 🔐 Login & Register Activities -->
+		<activity android:name=".LoginActivity" />
+		<activity android:name=".RegisterActivity" />
+		
+		<!-- 📓 Main Menu after login -->
+		<activity android:name=".MainActivity" />
+		
+		<!-- 📔 Journals -->
+		<activity android:name=".JournalActivity" />
+		
+		<!-- 😊 Mood Tracker -->
+		<activity android:name=".MoodTrackerActivity" />
+		
+		<!-- 🧘 Meditation -->
+		<activity android:name=".MeditationActivity" />
+		
+		<!-- 🔐 Optional app lock -->
+		<activity android:name=".SecurityActivity" />
+	
+	</application>
+
+</manifest>

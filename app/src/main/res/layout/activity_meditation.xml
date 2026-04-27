@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:padding="24dp"
+              android:gravity="center"
+              android:background="@color/cardview_light_background"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent">
+	
+	
+	<ImageView
+			android:id="@+id/appLogo"
+			android:layout_width="160dp"
+			android:layout_height="160dp"
+			android:src="@drawable/mood"
+			android:background="@drawable/logo_round"
+			android:scaleType="centerCrop"
+			android:clipToOutline="true"
+			android:layout_marginBottom="16dp" />
+	
+	<TextView
+			android:text="Meditation and Relaxation"
+			android:textSize="20sp"
+			android:textStyle="bold"
+			android:textColor="@color/black"
+			android:gravity="center"
+			android:layout_marginBottom="24dp"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" />
+	
+	<Button
+			android:id="@+id/breathingBtn"
+			android:text="Breathing Meditation"
+			android:background="@drawable/light_button_green"
+			android:textColor="#FFFFFF"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp" android:backgroundTint="#05445D"/>
+	
+	<Button
+			android:id="@+id/relaxingBtn"
+			android:text="Relaxing Meditation"
+			android:background="@drawable/light_button_green"
+			android:textColor="#FFFFFF"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp" />
+	
+	<Button
+			android:id="@+id/sleepBtn"
+			android:text="Sleep Frequency"
+			android:background="@drawable/light_button_green"
+			android:textColor="#FFFFFF"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp"/>
+
+</LinearLayout>

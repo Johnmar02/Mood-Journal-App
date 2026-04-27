@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- Existing colors -->
+	<color name="black">#FF000000</color>
+	<color name="white">#FFFFFFFF</color>
+	
+	<!-- Material theme colors -->
+	<color name="purple_200">#77dd77</color>
+	<color name="purple_700">#77dd77</color>
+	<color name="teal_200">#77dd77</color>
+	<color name="teal_700">#77dd77</color>
+	
+	<!-- Light UI / custom colors -->
+	<color name="light_green">#A5D6A7</color>
+	<color name="soft_green">#C8E6C9</color>
+	<color name="light_gray">#F5F5F5</color>
+	<color name="hint_gray">#80CCCCCC</color>
+	<color name="text_dark">#2D2D2D</color>
+</resources>

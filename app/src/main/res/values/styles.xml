@@ -1,0 +1,28 @@
+<resources>
+	
+	<!-- MAIN APP THEME -->
+	<style name="Theme.MentalHealthJournal" parent="Theme.MaterialComponents.Light.NoActionBar">
+		<!-- Default Text Colors -->
+		<item name="android:textColor">@color/text_dark</item>
+		<item name="android:textColorHint">@color/hint_gray</item>
+		
+		<!-- Background for all screens -->
+		<item name="android:windowBackground">@color/light_gray</item>
+		
+		<!-- Force buttons to use our custom style -->
+		<item name="android:buttonStyle">@style/RoundedButton</item>
+		
+		<!-- Override Material button colors -->
+		<item name="colorPrimary">#77dd77</item>
+		<item name="colorPrimaryVariant">#77dd77</item>
+		<item name="colorOnPrimary">@color/white</item>
+	</style>
+	
+	<style name="RoundedButton" parent="Widget.MaterialComponents.Button">
+		<item name="android:background">#77dd77</item>
+		<item name="android:textColor">@color/white</item>
+	</style>
+
+
+
+</resources>

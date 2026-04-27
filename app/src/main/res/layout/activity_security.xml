@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="20dp"
+            android:background="@color/cardview_light_background" android:layout_marginTop="100dp">
+	
+	<LinearLayout
+			android:orientation="vertical"
+			android:gravity="center_horizontal"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content">
+		
+		<!-- Logo -->
+		<ImageView
+				android:id="@+id/logoImage"
+				android:layout_width="147dp"
+				android:layout_height="144dp"
+				android:src="@drawable/mood"
+				android:scaleType="centerCrop"
+				android:background="@drawable/rounded_logo"
+				android:padding="10dp"
+				android:layout_marginBottom="20dp"/>
+		
+		<!-- Username Display -->
+		<TextView
+				android:id="@+id/usernameDisplay"
+				android:text="Logged in as: user"
+				android:textColor="#000000"
+				android:textSize="18sp"
+				android:layout_marginBottom="20dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"/>
+		
+		<!-- Old Password -->
+		<EditText
+				android:id="@+id/oldPassInput"
+				android:hint="Old password"
+				android:textColor="#000000"
+				android:textColorHint="#000000"
+				android:inputType="textPassword"
+				android:background="@drawable/light_round_button"
+				android:padding="14dp"
+				android:layout_marginBottom="15dp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"/>
+		
+		<!-- New Password -->
+		<EditText
+				android:id="@+id/newPassInput"
+				android:hint="New password"
+				android:textColor="#000000"
+				android:textColorHint="#000000"
+				android:inputType="textPassword"
+				android:background="@drawable/light_round_button"
+				android:padding="14dp"
+				android:layout_marginBottom="15dp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"/>
+		
+		<!-- Confirm New Password -->
+		<EditText
+				android:id="@+id/confirmPassInput"
+				android:hint="Confirm new password"
+				android:textColor="#000000"
+				android:textColorHint="#000000"
+				android:inputType="textPassword"
+				android:background="@drawable/light_round_button"
+				android:padding="14dp"
+				android:layout_marginBottom="25dp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"/>
+		
+		<!-- Update Button -->
+		<Button
+				android:id="@+id/updateBtn"
+				android:text="Update Password"
+				android:textColor="#FFFFFF"
+				android:background="@drawable/light_button_green"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"/>
+	
+	</LinearLayout>
+</ScrollView>

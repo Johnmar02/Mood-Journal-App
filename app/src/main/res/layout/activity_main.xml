@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:gravity="center"
+              android:background="#FFFFFF"
+              android:padding="24dp">
+	
+	<ImageView
+			android:id="@+id/appLogo"
+			android:layout_width="160dp"
+			android:layout_height="160dp"
+			android:src="@drawable/mood"
+			android:background="@drawable/logo_round"
+			android:scaleType="centerCrop"
+			android:clipToOutline="true"
+			android:layout_marginBottom="16dp" />
+	
+	<TextView
+			android:text="Mental Health Journal"
+			android:textSize="22sp"
+			android:textStyle="bold"
+			android:textColor="#333333"
+			android:gravity="center"
+			android:layout_marginBottom="24dp"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content" />
+	
+	<Button
+			android:id="@+id/journalBtn"
+			android:text="Journal"
+			android:textColor="#FFFFFF"
+			android:background="@drawable/light_button_green"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp" />
+	
+	<Button
+			android:id="@+id/moodBtn"
+			android:text="Mood Tracker"
+			android:textColor="#FFFFFF"
+			android:background="@drawable/light_button_green"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp" />
+	
+	<Button
+			android:id="@+id/meditationBtn"
+			android:text="Meditation"
+			android:textColor="#FFFFFF"
+			android:background="@drawable/light_button_green"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp" />
+	
+	<Button
+			android:id="@+id/securityBtn"
+			android:text="Settings and Security"
+			android:textColor="#FFFFFF"
+			android:background="@drawable/light_button_green"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="6dp" />
+
+</LinearLayout>

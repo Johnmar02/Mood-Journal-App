@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+          android:type="linear"
+          android:startColor="#1A1A2E"
+          android:endColor="#16213E"
+          android:angle="90"/>
